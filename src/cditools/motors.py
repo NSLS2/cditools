@@ -168,10 +168,10 @@ class VPM(Device):
             "y": (EpicsMotor, "Mir:VPM-Ax:TY}Mtr", {}),
             "x": (EpicsMotor, "Mir:VPM-Ax:TX}Mtr", {}),
             "yaw": (EpicsMotorRO, "Mir:VPM-Ax:Yaw}Mtr", {}),
-            "us_lt": (EpicsMotorRO, "Mir:VPM-Ax:XU}Mtr", {}),
-            "ds_lt": (EpicsMotorRO, "Mir:VPM-Ax:XD}Mtr", {}),
-            "us_b": (EpicsMotorRO, "Mir:VPM-Ax:UB}Mtr", {}),
-            "ds_b": (EpicsMotorRO, "Mir:VPM-Ax:DB}Mtr", {}),
+            "us_lt": (EpicsMotor, "Mir:VPM-Ax:XU}Mtr", {}),
+            "ds_lt": (EpicsMotor, "Mir:VPM-Ax:XD}Mtr", {}),
+            "us_b": (EpicsMotor, "Mir:VPM-Ax:UB}Mtr", {}),
+            "ds_b": (EpicsMotor, "Mir:VPM-Ax:DB}Mtr", {}),
             "bend": (EpicsMotorRO, "Mir:VPM-Ax:Bnd}Mtr", {}),
             "bend_off": (EpicsMotorRO, "Mir:VPM-Ax:BndOff}Mtr", {}),
         }
@@ -207,10 +207,10 @@ class HPM(Device):
             "ds_x": (EpicsMotor, "Mir:HPM-Ax:XD}Mtr", {}),
             "x": (EpicsMotor, "Mir:HPM-Ax:TX}Mtr", {}),
             "yaw": (EpicsMotorRO, "Mir:HPM-Ax:Yaw}Mtr", {}),
-            "us_lt": (EpicsMotorRO, "Mir:HPM-Ax:XU}Mtr", {}),
-            "ds_lt": (EpicsMotorRO, "Mir:HPM-Ax:XD}Mtr", {}),
-            "us_b": (EpicsMotorRO, "Mir:HPM-Ax:UB}Mtr", {}),
-            "ds_b": (EpicsMotorRO, "Mir:HPM-Ax:DB}Mtr", {}),
+            "us_lt": (EpicsMotor, "Mir:HPM-Ax:XU}Mtr", {}),
+            "ds_lt": (EpicsMotor, "Mir:HPM-Ax:XD}Mtr", {}),
+            "us_b": (EpicsMotor, "Mir:HPM-Ax:UB}Mtr", {}),
+            "ds_b": (EpicsMotor, "Mir:HPM-Ax:DB}Mtr", {}),
         }
     )
 
